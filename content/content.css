@@ -1,0 +1,121 @@
+#astra-container {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 2147483647;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+#astra-orb {
+    width: 60px;
+    height: 60px;
+    background: #0f172a;
+    border-radius: 50%;
+    cursor: pointer; /* Changed from grab to pointer */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 2px solid #38bdf8;
+    transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+#astra-orb:hover {
+    transform: scale(1.1);
+}
+
+.orb-logo-wrapper {
+    width: 75%;
+    height: 75%;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+#orb-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+#astra-menu {
+    display: none;
+    flex-direction: column;
+    background: #1e293b;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 8px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+#astra-menu.active {
+    display: flex;
+    animation: popUp 0.3s ease;
+}
+
+@keyframes popUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+#astra-menu button {
+    background: transparent;
+    color: #f1f5f9;
+    border: none;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 6px;
+    white-space: nowrap;
+}
+
+#astra-menu button:hover {
+    background: #38bdf8;
+    color: #000;
+}
+
+/* Rabbit Loading Overlay */
+#astra-loading-overlay {
+    position: fixed; top: 0; left: 0; width: 100vw; height: 100vh;
+    background: rgba(11, 15, 26, 0.7);
+    backdrop-filter: blur(10px);
+    display: none; flex-direction: column;
+    justify-content: center; align-items: center;
+    z-index: 2147483647; color: #38bdf8; font-family: sans-serif;
+}
+#astra-loading-overlay.astra-active { display: flex; }
+#astra-rabbit { width: 150px; margin-bottom: 20px; border-radius: 20px; }
+
+/* Orb Container */
+#astra-wrapper {
+    position: fixed; bottom: 30px; right: 30px; z-index: 2147483646;
+    font-family: 'Inter', sans-serif;
+}
+
+#astra-orb {
+    width: 60px; height: 60px; background: #0f172a; border-radius: 50%;
+    border: 2px solid #38bdf8; cursor: pointer; overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5); transition: 0.3s;
+}
+#astra-orb:hover { transform: scale(1.1); }
+#astra-orb img { width: 100%; height: 100%; object-fit: contain; }
+
+/* Menu */
+#astra-menu {
+    display: none; position: absolute; bottom: 70px; right: 0;
+    background: #1e293b; border-radius: 12px; padding: 10px;
+    width: 180px; box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+#astra-menu.astra-show { display: flex; flex-direction: column; gap: 8px; }
+
+#astra-menu button {
+    background: #334155; color: white; border: none; padding: 10px;
+    border-radius: 6px; cursor: pointer; font-weight: 600; text-align: left;
+}
+#astra-menu button:hover { background: #38bdf8; color: #000; }
+#astra-menu #astra-fill { background: #38bdf8; color: #000; }

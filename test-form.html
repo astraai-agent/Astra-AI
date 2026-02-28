@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Astra AI | Test Environment</title>
+    <style>
+        :root {
+            --primary: #005be2;
+            --bg: #0f172a;
+        }
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background-color: var(--bg);
+            color: white;
+            display: flex;
+            justify-content: center;
+            padding: 50px 20px;
+        }
+        .form-card {
+            background: #1e293b;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            width: 100%;
+            max-width: 500px;
+            border: 1px solid #334155;
+        }
+        h2 { margin-top: 0; color: #38bdf8; }
+        p { color: #94a3b8; font-size: 0.9rem; margin-bottom: 30px; }
+        
+        .field-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 8px; font-size: 0.85rem; font-weight: 600; color: #cbd5e1; }
+        
+        input {
+            width: 100%;
+            padding: 12px;
+            background: #0f172a;
+            border: 1px solid #334155;
+            border-radius: 8px;
+            color: white;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #38bdf8;
+            box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+        }
+
+        /* Astra AI fill animation target */
+        input.astra-filled {
+            animation: pulse-blue 1.5s;
+        }
+
+        @keyframes pulse-blue {
+            0% { box-shadow: 0 0 0 0px rgba(0, 242, 254, 0.7); }
+            100% { box-shadow: 0 0 0 15px rgba(0, 242, 254, 0); }
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #38bdf8, #005be2);
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-card">
+    <h2>Astra Test Bench</h2>
+    <p>Use the floating Astra Orb to fill this premium form using your Vault data.</p>
+
+    <form id="testForm">
+        <div class="field-group">
+            <label>First Name</label>
+            <input type="text" name="firstName" id="fname" placeholder="Enter given name">
+        </div>
+
+        <div class="field-group">
+            <label>Last Name</label>
+            <input type="text" name="lastName" id="lname" placeholder="Enter surname">
+        </div>
+
+        <div class="field-group">
+            <label>Email Address</label>
+            <input type="email" name="email" id="user_email" placeholder="email@example.com">
+        </div>
+
+        <div class="field-group">
+            <label>Aadhar Number (ID)</label>
+            <input type="text" name="aadhar_no" id="uid" placeholder="XXXX-XXXX-XXXX">
+        </div>
+
+        <div class="field-group">
+            <label>Upload Aadhar Card</label>
+            <input type="file" name="aadhar_upload" id="aadhar_doc_input">
+        </div>
+
+        <button type="button" onclick="alert('Form Submitted!')">Submit Application</button>
+    </form>
+</div>
+
+</body>
+</html>

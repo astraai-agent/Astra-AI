@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Astra AI Pro",
+  "version": "8.0",
+  "permissions": ["storage", "unlimitedStorage", "activeTab"],
+  "action": { "default_icon": "icons/icon-128.png" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content/content.js"]
+  }],
+  "web_accessible_resources": [{
+    "resources": ["icons/*", "rabbit.gif", "vault/*"],
+    "matches": ["<all_urls>"]
+  }]
+}

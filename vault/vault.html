@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Astra Vault</title>
+    <link rel="stylesheet" href="vault.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>Astra <span>Titanium</span></h1>
+            <p>Unified Storage and Document Repository</p>
+        </header>
+
+        <div class="main-grid">
+            <section class="side-panel">
+                <div class="glass-card">
+                    <h3>Manual Data</h3>
+                    <input type="text" id="m-key" placeholder="Key (e.g. Username)">
+                    <input type="text" id="m-val" placeholder="Value">
+                    <button id="add-m" class="btn-primary">Store Data</button>
+                </div>
+
+                <div class="glass-card">
+                    <h3>Document Repository</h3>
+                    <input type="text" id="f-label" placeholder="Document Label">
+                    <input type="file" id="f-input" style="display:none">
+                    <button id="f-trigger" class="btn-outline">Select File</button>
+                    <p id="f-status">No file selected</p>
+                    <button id="add-f" class="btn-primary btn-purple">Upload Document</button>
+                </div>
+
+                <div class="glass-card locked-card">
+                    <div class="lock-overlay">
+                        <p class="lock-text">Coming Soon</p>
+                    </div>
+                    <h3>AI Neural Extract</h3>
+                    <p class="card-desc">Automatic ID and Passport Parsing</p>
+                </div>
+            </section>
+
+            <section class="main-panel">
+                <div class="section-title">Stored Intelligence</div>
+                <div id="data-list" class="scroll-box"></div>
+
+                <div class="section-title" style="margin-top:40px;">Digital Repository</div>
+                <div id="file-list" class="scroll-box"></div>
+            </section>
+        </div>
+        <button id="wipe" class="btn-danger">Purge Vault</button>
+    </div>
+    <script src="vault.js"></script>
+</body>
+</html>

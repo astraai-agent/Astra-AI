@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+:root { --bg: #020617; --card: #0f172a; --accent: #38bdf8; --purple: #7c3aed; }
+body { background: var(--bg); color: #fff; font-family: 'Inter', sans-serif; padding: 40px; margin: 0; }
+
+.dashboard { max-width: 1050px; margin: 0 auto; background: var(--card); padding: 50px; border-radius: 40px; border: 1px solid rgba(255,255,255,0.05); box-shadow: 0 50px 100px rgba(0,0,0,0.8); }
+
+h1 { font-weight: 800; font-size: 44px; margin: 0; letter-spacing: -2px; }
+h1 span { background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+.main-grid { display: grid; grid-template-columns: 320px 1fr; gap: 50px; margin-top: 40px; }
+.glass-card { background: rgba(255,255,255,0.02); padding: 25px; border-radius: 24px; border: 1px solid rgba(255,255,255,0.05); margin-bottom: 20px; position: relative; }
+
+/* Locked Feature UI */
+.locked-card { opacity: 0.6; }
+.lock-overlay { position: absolute; inset: 0; background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(6px); border-radius: 24px; display: flex; justify-content: center; align-items: center; z-index: 2; }
+.lock-text { font-weight: 800; font-size: 11px; text-transform: uppercase; color: var(--accent); letter-spacing: 2px; border: 1px solid var(--accent); padding: 8px 16px; border-radius: 10px; }
+
+h3 { font-size: 11px; color: var(--accent); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; font-weight: 800; }
+.card-desc { font-size: 12px; color: #64748b; margin-top: -10px; }
+
+input { width: 100%; background: #020617; border: 1px solid #1e293b; padding: 14px; border-radius: 14px; color: white; margin-bottom: 12px; box-sizing: border-box; font-family: 'Inter'; }
+
+.btn-primary { 
+    width: 100%; padding: 16px; border: none; border-radius: 14px; 
+    background: linear-gradient(135deg, #38bdf8, #2563eb); color: white; 
+    font-weight: 800; cursor: pointer; transition: 0.3s; 
+}
+.btn-primary:hover { transform: translateY(-2px); filter: brightness(1.1); }
+.btn-purple { background: linear-gradient(135deg, #7c3aed, #4f46e5); }
+.btn-outline { width: 100%; padding: 12px; background: transparent; border: 2px dashed #334155; color: #94a3b8; border-radius: 14px; cursor: pointer; font-weight: 700; }
+
+#f-status { font-size: 10px; color: #64748b; margin: 10px 0; text-align: center; font-weight: 600; }
+
+.row { background: rgba(255,255,255,0.02); padding: 20px; border-radius: 20px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; border: 1px solid rgba(255,255,255,0.05); }
+.section-title { font-weight: 800; font-size: 11px; text-transform: uppercase; letter-spacing: 2px; color: #475569; margin-bottom: 20px; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 10px; }
+
+.btn-danger { background: transparent; border: 1px solid #ef4444; color: #ef4444; padding: 12px 24px; border-radius: 14px; cursor: pointer; margin-top: 40px; font-weight: 800; }
+.btn-dl { background: #10b981; color: white; border: none; padding: 8px 16px; border-radius: 10px; font-size: 11px; font-weight: 800; cursor: pointer; text-decoration: none; }
